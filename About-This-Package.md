@@ -15,7 +15,14 @@ The goals :
 Indexes are created by tool version -> data source version > organism-dataset. Each data source specifies
 the format of each of its datasets and each tool has its own sets of command to index the reference data.
 
-This documentation covers:
-  1) [The Usage](#the-usage)
+The package is currently written in bash shell and assumed the reference datasets are already downloaded and
+the alignment tool(s) installed.
+
+# Dependencies
+ 1) Linux 
+ 2) sh shell
+
+See Also : 
+  1) [How To Use This Package](#how-to-use-this-package)
   2) [The Package Organization](#the-package-organization)
   3) [The Package Integration](#the-package-integration)
