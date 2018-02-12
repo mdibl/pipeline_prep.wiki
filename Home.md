@@ -1,6 +1,6 @@
 ## Pipeline-prep
 
-This package pre-indexes the reference before running a given data pipeline.
+This package pre-indexes the reference used in data pipelines.
 The package includes indexers, triggers, and datasets configuration.
 
 ## Indexers
