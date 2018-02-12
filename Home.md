@@ -8,7 +8,7 @@ Each indexer is a reusable module that uses the index program of the associated 
 to pre-index the reference before running a given data pipeline.
 Each run generates a unique log file that contains useful information about the dataset and the version of the tool used to generate the indexes. Current indexers include:
 1. [[Bwa | Bwa-Indexer]]
-2. [[Bowtie2 | Bowtie2]]
+2. [[Bowtie2 | Bowtie2-Indexer]]
 3. [[Hisat2 | Hisat2]]
 4. [[Kallisto | Kallisto]]
 
