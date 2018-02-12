@@ -31,12 +31,12 @@ Current triggers include:
  2) sh shell
 
 ## Package Organization
-1. data_sources/   -- a directory containing data sources config files
-2. tools/          -- a directory containing indexers 
-3. Configuration.cfg             -- a config file to set global variables
-4. newDatasetVersionTrigger.sh.  -- a trigger that run the indexers each time a new release of
+1. **data_sources/ **  -- a directory containing data sources config files
+2. **tools/  **        -- a directory containing indexers 
+3. **Configuration.cfg **            -- a config file to set global variables
+4. **newDatasetVersionTrigger.sh ** -- a trigger that run the indexers each time a new release of
                                     the targeted reference has been downloaded
-5. newToolVersionTrigger.sh.      -- a trigger that run the indexers each time a new version of
+5. **newToolVersionTrigger.sh **      -- a trigger that run the indexers each time a new version of
                                     the targeted alignment tool has been installed
 ## Package Documentation
 1. [[About This Package|About-This-Package]]
