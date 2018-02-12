@@ -18,9 +18,6 @@ the format of each of its datasets and each tool has its own sets of command to 
 The package is currently written in bash shell and assumes the reference datasets are already downloaded and
 the alignment tool(s) installed.
 
-## Dependencies
- 1) Linux 
- 2) sh shell
 
 ## Documentation 
   1) [How To Use This Package](#how-to-use-this-package)
