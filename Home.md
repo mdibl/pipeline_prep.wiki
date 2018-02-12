@@ -20,3 +20,6 @@ The package includes indexers, triggers, and datasets configuration.
 ## Dependencies
  1) Linux 
  2) sh shell
+
+## Package Documentation
+1. [About This Package](#About-This-Package)
