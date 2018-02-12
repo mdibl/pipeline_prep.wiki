@@ -37,7 +37,8 @@ Current triggers include:
 ```
 2. **tools/**       
 ```
- -- a directory containing indexers 
+ -- a directory containing indexer scripts and configuration files.
+    Each indexer is a sub-directory
 ```
 3. **Configuration.cfg**            
 ```
