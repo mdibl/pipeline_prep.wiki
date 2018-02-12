@@ -17,3 +17,6 @@ The package includes indexers, triggers, and datasets configuration.
 1. Ensembl
 2. Wormbase
 
+## Dependencies
+ 1) Linux 
+ 2) sh shell
