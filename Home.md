@@ -13,12 +13,9 @@ Each run generates a unique log file that contains useful information about the 
 4. [[Kallisto | Kallisto]]
 
 ## Triggers
-Triggers are an automation that toggles pre-indexing of the reference each time one of the following events happen:
-1. A new version of the alignment tool was installed, or
-2. A new release of the reference was downloaded
+Triggers are an automation that toggles pre-indexing of the reference each time a new version of the alignment tool was installed, or a new release of the reference was downloaded.
 
 Current triggers include: 
-
 1. New dataset release trigger
 2. New indexer version trigger
 
