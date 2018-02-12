@@ -21,8 +21,7 @@ the alignment tool(s) installed.
 
 ## Documentation 
   1) [How To Use This Package](#how-to-use-this-package)
-  2) [Package Organization](#the-package-organization)
   3) [Indexers](#indexers)
   4) [Triggers](#triggers)
-  5) [Data Source Config](#data-source-config)
+  5) [Data Sources ](#data-source-config)
   6) [Package Integration](#the-package-integration)
