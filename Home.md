@@ -3,6 +3,9 @@
 This package pre-indexes the reference used in data pipelines.
 The package includes indexers, triggers, and datasets configuration.
 
+## Package Documentation
+1. [[About This Package|About-This-Package]]
+
 ## Indexers
 Each indexer is a reusable module that uses the index program of the associated alignment tool 
 to pre-index the reference before running a given data pipeline.
@@ -51,5 +54,3 @@ Current triggers include:
 -- a trigger that run the indexers each time a new version of
    the targeted alignment tool has been installed
 ```
-## Package Documentation
-1. [[About This Package|About-This-Package]]
