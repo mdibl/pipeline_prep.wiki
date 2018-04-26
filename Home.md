@@ -4,7 +4,7 @@ This package pre-indexes the reference used in data pipelines.
 The package includes indexers, triggers, and datasets configuration.
 
 1. [[About This Package|About-This-Package]]
-2. [Adding A New Index](#adding-a-new-indexer)
+2. [Adding A New Indexer](#adding-a-new-indexer)
 
 ## Adding A New Indexer
 ## Indexers
