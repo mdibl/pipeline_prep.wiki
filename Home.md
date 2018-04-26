@@ -7,9 +7,7 @@ The package includes indexers, triggers, and datasets configuration.
 1. [[How To Install This Repos |How-To-Install-This-Repos]]
 2. [[About This Package|About-This-Package]]
 3. [Package Dependencies](#dependencies)
-3. [Adding A New Indexer](#adding-a-new-indexer)
-
-## Getting Started
+4. [Adding A New Indexer](#adding-a-new-indexer)
 
 ## Adding A New Indexer
 ## Dependencies
