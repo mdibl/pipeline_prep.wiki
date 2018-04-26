@@ -22,14 +22,16 @@ the alignment tool(s) installed.
 
 The information under the root directory of the package is organized as follow:
 
- - [Data Sources Base](#data-sources-base)(data_sources) 
+ - [Data Sources Base](#data-sources)(data_sources) 
  - [Indexers](#indexers)(tools)  
  - [Triggers](#triggers)
  - [Package Main Config File](#package-main-config-file)(Configuration.cfg)
  
 
-## Data Sources Base
-
+## Data Sources
+```
+  Directory: data_sources/
+```
 Each data source is config file (source_name.cfg) under data_sources/   
 The config file contains the following global environment variables:
 
