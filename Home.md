@@ -10,12 +10,15 @@ The package includes indexers, triggers, and datasets configuration.
 4. [[How To Add A New Indexer | How-To-Add-A-New-Indexer]]
 5. [[About This Package|About-This-Package]]
 6. [Package Dependencies](#dependencies)
+7. [Package Organization](#package-organization)
 
 ## Dependencies
  1) Linux 
  2) sh shell
 
 ## Package Organization
+The root directory of this package contains the following files and sub-directories:
+
 1. **data_sources/**  
  ```
   -- a directory containing data sources config files
