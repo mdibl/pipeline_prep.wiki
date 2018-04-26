@@ -20,11 +20,9 @@ the alignment tool(s) installed.
 
 
 ## Documentation 
-  1) [How To Use This Package](#how-to-use-this-package)
-  2) [Package Organization](#the-package-organization)
-  3) [Package Integration](#the-package-integration)
 
-# How To Use This Package
+  1) [Package Organization](#the-package-organization)
+  2) [Package Integration](#the-package-integration)
 
 # The Package Organization
 
