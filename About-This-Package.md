@@ -32,8 +32,9 @@ The information under the root directory of the package is organized as follow:
 
  - [Data Sources Base](#data-sources-base)(data_sources) 
  - [Indexers](#indexers)(tools)  
- - [Package Main Config File](#package-main-config-file)(Configuration.cfg)
  - [Triggers](#triggers)
+ - [Package Main Config File](#package-main-config-file)(Configuration.cfg)
+ 
 
 ## Data Sources Base
 
@@ -121,4 +122,3 @@ Sets global environment variables to be used across triggers and indexers - this
 ## New Tool Version Index Trigger
 
 ## Automate Pre-indexing step
-
