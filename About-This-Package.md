@@ -52,9 +52,9 @@ to pre-index the reference before running a given data pipeline.
 Each run generates a unique log file that contains useful information about the dataset and the version of the tool used to generate the indexes.
 
 Current indexers include:
-1. [Bwa ] [1]
-2. [Bowtie2 ] [2]
-3. [Hisat2 ] [3]
+1. [Bwa][1]
+2. [Bowtie2][2]
+3. [Hisat2][3]
 4. [Kallisto][4]
 
 Each indexer is a directory under tools  and each directory contains the following files:
