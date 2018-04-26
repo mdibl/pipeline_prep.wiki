@@ -122,7 +122,7 @@ Sets global environment variables to be used across triggers and indexers - this
    locally - the current version info is stored in a file
     in the root directory of each tool
    ```
-[1]: https://github.com/mdibl/pipeline-prep/tree/master/bwa
-[2]: https://github.com/mdibl/pipeline-prep/tree/master/bowtie2
-[3]: https://github.com/mdibl/pipeline-prep/tree/master/hisat2
-[4]: https://github.com/mdibl/pipeline-prep/tree/master/kallisto
+[1]: https://github.com/mdibl/pipeline-prep/tree/master/tools/bwa
+[2]: https://github.com/mdibl/pipeline-prep/tree/master/tools/bowtie2
+[3]: https://github.com/mdibl/pipeline-prep/tree/master/tools/hisat2
+[4]: https://github.com/mdibl/pipeline-prep/tree/master/tools/kallisto
