@@ -5,11 +5,12 @@ The package includes indexers, triggers, and datasets configuration.
 
 ## Getting Started 
 1. [[How To Install This Repos |How-To-Install-This-Repos]]
-2. [[About This Package|About-This-Package]]
-3. [Package Dependencies](#dependencies)
-4. [Adding A New Indexer](#adding-a-new-indexer)
+2. [[How To Run An Indexer | How-To-Run-An-Indexer ]]
+3. [[How To Run An Trigger | How-To-Run-An-Trigger ]] 
+4. [[How To Add A New Indexer | How-To-Add-A-New-Indexer]]
+5. [[About This Package|About-This-Package]]
+6. [Package Dependencies](#dependencies)
 
-## Adding A New Indexer
 ## Dependencies
  1) Linux 
  2) sh shell
