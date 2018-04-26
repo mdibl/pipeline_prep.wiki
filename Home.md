@@ -3,7 +3,8 @@
 This package pre-indexes the reference used in data pipelines.
 The package includes indexers, triggers, and datasets configuration.
 
-1. [Getting Started](#getting-started)
+## Getting Started 
+1. [[How To Install This Repos |How-To-Install-This-Repos]]
 2. [[About This Package|About-This-Package]]
 3. [Package Dependencies](#dependencies)
 3. [Adding A New Indexer](#adding-a-new-indexer)
