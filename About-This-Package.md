@@ -52,10 +52,10 @@ to pre-index the reference before running a given data pipeline.
 Each run generates a unique log file that contains useful information about the dataset and the version of the tool used to generate the indexes.
 
 Current indexers include:
-1. [[Bwa | Bwa-Indexer]]
-2. [[Bowtie2 | Bowtie2-Indexer]]
-3. [[Hisat2 | Hisat2]]
-4. [[Kallisto | Kallisto]]
+1. [Bwa ] [1]
+2. [Bowtie2 ] [2]
+3. [Hisat2 ] [3]
+4. [Kallisto][4]
 
 Each indexer is a directory under tools  and each directory contains the following files:
 
@@ -122,4 +122,7 @@ Sets global environment variables to be used across triggers and indexers - this
    locally - the current version info is stored in a file
     in the root directory of each tool
    ```
-
+[1]: https://github.com/mdibl/pipeline-prep/tree/master/bwa
+[2]: https://github.com/mdibl/pipeline-prep/tree/master/bowtie2
+[3]: https://github.com/mdibl/pipeline-prep/tree/master/hisat2
+[4]: https://github.com/mdibl/pipeline-prep/tree/master/kallisto
