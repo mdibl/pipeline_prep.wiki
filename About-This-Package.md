@@ -68,10 +68,11 @@ Sets global environment variables to be used across triggers and indexers - this
 Each data source is config file (tool.cfg) under data_sources/  - Each config file contains the following 
 global environment variables:
   1) DATASETS - Mapping between each dataset and its file format 
-  2) GENOME - AN ARRAY of the names of datasets that are genomic (the whole genome) - used as a flag for indexing options
-  3) DATA_SOURCE - name of the data source
+  2) GENOME - an array of the names of datasets that are genomic (the whole genome) - 
+              used as a flag for indexing options
+  3) ALIGN_TOOLS_LIST - List of alignment tools that use this data source to generate indexes
   4) ORGANISMS - list of organism as provived (datasets are stored by organisms)
-  5) and more
+  5) REFERENCE_FILE - Refence file kept by each indexer- contains list of datasets to index from this source
   
 ### Data Sources Used To Test
   1) Ensembl
@@ -115,7 +116,6 @@ tool indexes path,to index options.
 
 
 ## Automate Pre-indexing step
-
 
 
 
