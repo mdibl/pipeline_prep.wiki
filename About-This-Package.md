@@ -31,10 +31,9 @@ the alignment tool(s) installed.
 The information under the root directory of the package is organized as follow:
 
  - [Data Sources Base](#data-sources-base)(data_sources) 
- - [Indexers Base](#indexers-base)(tools)  
+ - [Indexers](#indexers)(tools)  
  - [Package Main Config File](#package-main-config-file)(Configuration.cfg)
- - [New Data Release Index Trigger](#new-data-release-index-trigger)(newDatasetVersionTrigger.sh)  
- - [New Tool Version Index Trigger](#new-tool-version-index-trigger)(newToolVersionTrigger.sh)  
+ - [Triggers](#triggers)
 
 ## Data Sources Base
 
@@ -46,14 +45,13 @@ The config file contains the following global environment variables:
               used as a flag for indexing options
   3) ALIGN_TOOLS_LIST - List of alignment tools that use this data source to generate indexes
   4) ORGANISMS - list of organism as provived (datasets are stored by organisms)
-  5) REFERENCE_FILE - Refence file kept by each indexer- contains list of datasets to index from this source
+  5) REFERENCE_FILE - Reference file kept by each indexer- contains list of datasets to index from this source
   
 ### Data Sources Used To Test
   1) Ensembl
   2) Wormbase
   
-## Indexers Base
-
+## Indexers
 Each tool is a directory under tools  and each directory contains the following files:
 
 1)	A readme.md file
@@ -85,7 +83,15 @@ tool indexes path,to index options.
      
   ```
 
-##### Tool Install Setup
+## Triggers
+Triggers are an automation that toggles pre-indexing of the reference each time a new version of the alignment tool was installed, or a new release of the reference was downloaded.
+
+Current triggers include: 
+1. [New dataset release trigger](#new-data-release-index-trigger)(newDatasetVersionTrigger.sh)  
+2. [New indexer version trigger](#new-tool-version-index-trigger)(newToolVersionTrigger.sh)  
+
+### New Data Release Index Trigger
+### New Tool Version Index Trigger
 
 ## Package Main Config File
 
@@ -115,5 +121,4 @@ Sets global environment variables to be used across triggers and indexers - this
 ## New Tool Version Index Trigger
 
 ## Automate Pre-indexing step
-
 
