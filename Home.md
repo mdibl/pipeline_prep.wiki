@@ -5,9 +5,11 @@ The package includes indexers, triggers, and datasets configuration.
 
 1. [Getting Started](#getting-started)
 2. [[About This Package|About-This-Package]]
+3. [Package Dependencies](#dependencies)
 3. [Adding A New Indexer](#adding-a-new-indexer)
 
 ## Getting Started
+
 ## Adding A New Indexer
 ## Dependencies
  1) Linux 
