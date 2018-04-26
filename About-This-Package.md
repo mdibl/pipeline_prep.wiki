@@ -65,8 +65,9 @@ Sets global environment variables to be used across triggers and indexers - this
 ## New Tool Version Index Trigger
 ## Data Sources Base
 
-Each data source is config file (tool.cfg) under data_sources/  - Each config file contains the following 
-global environment variables:
+Each data source is config file (source_name.cfg) under data_sources/   
+The config file contains the following global environment variables:
+
   1) DATASETS - Mapping between each dataset and its file format 
   2) GENOME - an array of the names of datasets that are genomic (the whole genome) - 
               used as a flag for indexing options
