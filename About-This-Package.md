@@ -53,7 +53,17 @@ The config file contains the following global environment variables:
   2) Wormbase
   
 ## Indexers
-Each tool is a directory under tools  and each directory contains the following files:
+Each indexer is a reusable module that uses the index program of the associated alignment tool 
+to pre-index the reference before running a given data pipeline.
+Each run generates a unique log file that contains useful information about the dataset and the version of the tool used to generate the indexes.
+
+Current indexers include:
+1. [[Bwa | Bwa-Indexer]]
+2. [[Bowtie2 | Bowtie2-Indexer]]
+3. [[Hisat2 | Hisat2]]
+4. [[Kallisto | Kallisto]]
+
+Each indexer is a directory under tools  and each directory contains the following files:
 
 1)	A readme.md file
 2)	A config file tool.cfg
