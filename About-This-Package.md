@@ -120,7 +120,4 @@ Sets global environment variables to be used across triggers and indexers - this
    locally - the current version info is stored in a file
     in the root directory of each tool
    ```
-## New Data Release Index Trigger
-## New Tool Version Index Trigger
 
-## Automate Pre-indexing step
